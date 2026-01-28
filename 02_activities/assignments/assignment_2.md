@@ -10,20 +10,21 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+Good example
+I chose the FiveThirtyEight visualization “The Three Types of Adam Sandler Movies” as my example of a good visualization because it effectively communicates patterns in the data while still visually engaging and easy to interpret. Here is the link to the visual: https://fivethirtyeight.com/features/the-three-types-of-adam-sandler-movies/
+ The scatter plot is an appropriate choice for showing the relationship between two quantitative variables, which allows viewers to clearly see how Adam Sandler movies differ in terms of how they are rated on Rotten Tomatoes and their  box office performance. The visual is also well labelled
+From an aesthetic perspective, the visualization is pleasing to look at. The use of different colours helps clearly differentiate between the shown clusters, making it easier to identify the groupings at a glance. This supports perceptual processing and reduces the effort required to distinguish between categories. At the same time, the data appears honest and factual, which helps maintain trust in the information being presented because the sources of the data were provided, This improves the substansive qulaity of the visual
+In addition, the  designer’s use of annotations helps guide the viewer’s attention and somewhat reduces cognitive load by highlighting key ideas rather than leaving all interpretation to the viewer. However, some of the aAlthonnotations may not be immediately clear to someone who has not read the accompanying article. Without the additional context provided by the text, the meaning behind certain annotations or cluster labels may be less obvious. Despite this limitation, the visualization is effective overall and succeeds in clearly communicating its intended message.
 
+Although I believe the visualization is effective overall, however, it could be improved in a few ways. As earlier mentioned, the understanding of some of the annotations required that the user read the full article, this may be unclear to viewers encountering the visualization on its own. I would make the annotations more clear and related to the data.  Accessibility of the visualization could also be strengthened by adding alternative text so the visualization is accessible to screen reader users. 
 
-
-
-
-
-
-      ```
+    ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
-
-
+     Bad Example
+I chose this donut visualization (see link here : https://www.jotform.com/blog/bad-data-visualization/ as my bad example because it makes the data difficult to interpret and compare ( Please note that the visualization I am refering to is the second one on the webpage). Although the chart is visually colourful, it use of a pie with many categories does not effectively communicate the values and this makes it hard for the viewer to accurately compare differences across the categories. The width and size of each pie segment do not clearly correspond to the actual values being represented. As a result, it is difficult to tell which category is larger or smaller without carefully reading each label. This increases cognitive load  for viewers and does not support quick and intuitive understanding of the visualization. In addition to this, the visualizations is not labelled. Adding a title would help us understand and make sense of what the visualization is about.
+I believe a bar chart would have been a better choice for this data. Bar charts make comparisons easier because differences in length of a bar  are much easier to perceive than differences in angles or areas. A bar chart would also allow the values to be ordered, which would further improve clarity and help viewers quickly identify patterns or extremes in the data.
+The use of multiple colours in this visualization also does not appear to serve a clear purpose especially with many categories. The heavy reliance on colour to distinguish categories may be difficult for viewers with colour vision deficiencies, hence limiting the accessibility of the visualization. If a bar chart were used, a simpler and more consistent colour scheme would be more effective.
 
 
 
